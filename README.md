@@ -3,7 +3,7 @@
 ㅤ
 <p align="center"
 
-<sub>[fluffle.cc](https://fluffle.cc/iacedlove)ㅤㅤ[atabook](https://praisekink.atabook.org/)ㅤㅤ[strawpage](https://staigstrwberry.straw.page/)ㅤㅤ[listo](https://listography.com/painfuIyearning)</sub>
+<sub>[fluffle.cc](https://fluffle.cc/veiledlove)ㅤㅤ[atabook](https://praisekink.atabook.org/)ㅤㅤ[strawpage](https://staigstrwberry.straw.page/)ㅤㅤ[listo](https://listography.com/painfuIyearning)</sub>
 
 <p></p>
 <p></p>
